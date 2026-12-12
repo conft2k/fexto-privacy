@@ -4,13 +4,13 @@ title: Terms of Service
 lang: en
 ---
 
-[Fexto](/en/) · [한국어](../) · [Privacy Policy](../../privacy/en/)
+[FEXTO](/en/) · [한국어](../) · [Privacy Policy](../../privacy/en/)
 
-# Terms of Service - Fexto - Currency Converter
+# Terms of Service - FEXTO Currency Converter
 
 Effective date: 2026-12-12
 
-These terms set out the conditions for using the Fexto - Currency Converter app ("the app"). The app is provided by an individual developer in the Republic of Korea ("the developer", publishing as Fexto Team). By installing or using the app, you agree to these terms.
+These terms set out the conditions for using the FEXTO Currency Converter app ("the app"). The app is provided by an individual developer in the Republic of Korea ("the developer", publishing as Fexto Team). By installing or using the app, you agree to these terms.
 
 ## 1. The service
 
