@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-[한국어](../)
+[한국어](../) · [Terms of Service](../terms/en/)
 
 # Privacy Policy - Fexto - Currency Converter
 
