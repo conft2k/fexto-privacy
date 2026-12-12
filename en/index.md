@@ -10,7 +10,7 @@ lang: en
 
 Effective date: 2026-12-12
 
-This policy explains what information the Fexto - Currency Converter app ("the app") handles. The app is developed by an individual developer in the Republic of Korea. Contact: contf2k@gmail.com
+This policy explains what information the Fexto - Currency Converter app ("the app") handles. The app is developed by an individual developer in the Republic of Korea. Contact: conft2k@gmail.com
 
 ## 1. Summary
 
@@ -93,4 +93,4 @@ If this policy changes, the developer will update the effective date at the top 
 For questions about this policy, contact the privacy officer and department:
 
 - Fexto Team
-- Email: contf2k@gmail.com
+- Email: conft2k@gmail.com

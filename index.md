@@ -10,7 +10,7 @@ lang: ko
 
 시행일: 2026-12-12
 
-이 방침은 Fexto - Currency Converter 앱("앱")이 어떤 정보를 다루는지 설명합니다. 앱은 대한민국에 거주하는 개인 개발자가 만들었습니다. 연락처: contf2k@gmail.com
+이 방침은 Fexto - Currency Converter 앱("앱")이 어떤 정보를 다루는지 설명합니다. 앱은 대한민국에 거주하는 개인 개발자가 만들었습니다. 연락처: conft2k@gmail.com
 
 ## 1. 요약
 
@@ -93,4 +93,4 @@ Google이 이 정보를 어떻게 수집하고 이용하는지는 Google 정책�
 이 방침에 관한 문의는 아래로 해 주세요.
 
 - 개인정보 보호책임자 및 담당 부서: Fexto 개발팀
-- 연락처(이메일): contf2k@gmail.com
+- 연락처(이메일): conft2k@gmail.com
