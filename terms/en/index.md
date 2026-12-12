@@ -35,7 +35,7 @@ These terms set out the conditions for using the Fexto - Currency Converter app 
 ## 4. Ads
 
 - The app shows Google AdMob ads. Advertisers and Google decide the ad content; the developer does not endorse it.
-- Information handled for ads is described in the Privacy Policy (https://conft2k.github.io/fexto-privacy/en/).
+- Information handled for ads is described in the Privacy Policy (https://fexto.app/en/).
 
 ## 5. Your obligations
 

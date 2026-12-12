@@ -35,7 +35,7 @@ lang: ko
 ## 4. 광고
 
 - 앱은 Google AdMob 광고를 표시합니다. 광고 내용은 광고주와 Google이 정하며 개발자가 보증하지 않습니다.
-- 광고와 관련된 정보 처리는 개인정보처리방침(https://conft2k.github.io/fexto-privacy/)을 따릅니다.
+- 광고와 관련된 정보 처리는 개인정보처리방침(https://fexto.app/)을 따릅니다.
 
 ## 5. 이용자의 의무
 
