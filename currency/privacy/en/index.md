@@ -4,13 +4,13 @@ title: Privacy Policy
 lang: en
 ---
 
-[Fexto](/en/) · [한국어](../) · [Terms of Service](../../terms/en/)
+[FEXTO](/en/) · [한국어](../) · [Terms of Service](../../terms/en/)
 
-# Privacy Policy - Fexto - Currency Converter
+# Privacy Policy - FEXTO Currency Converter
 
 Effective date: 2026-12-12
 
-This policy explains what information the Fexto - Currency Converter app ("the app") handles. The app is developed by an individual developer in the Republic of Korea. Contact: conft2k@gmail.com
+This policy explains what information the FEXTO Currency Converter app ("the app") handles. The app is developed by an individual developer in the Republic of Korea. Contact: conft2k@gmail.com
 
 ## 1. Summary
 

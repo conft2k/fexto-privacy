@@ -4,13 +4,13 @@ title: 이용약관
 lang: ko
 ---
 
-[Fexto](/) · [English](./en/) · [개인정보처리방침](../privacy/)
+[FEXTO](/) · [English](./en/) · [개인정보처리방침](../privacy/)
 
-# 이용약관 - Fexto - Currency Converter
+# 이용약관 - FEXTO Currency Converter
 
 시행일: 2026-12-12
 
-이 약관은 Fexto - Currency Converter 앱("앱")을 이용하는 조건을 정합니다. 앱은 대한민국에 거주하는 개인 개발자("개발자", 표기명 Fexto Team)가 제공합니다. 앱을 설치하거나 이용하면 이 약관에 동의한 것으로 봅니다.
+이 약관은 FEXTO Currency Converter 앱("앱")을 이용하는 조건을 정합니다. 앱은 대한민국에 거주하는 개인 개발자("개발자", 표기명 Fexto Team)가 제공합니다. 앱을 설치하거나 이용하면 이 약관에 동의한 것으로 봅니다.
 
 ## 1. 서비스 내용
 

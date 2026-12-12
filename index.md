@@ -1,18 +1,18 @@
 ---
 layout: default
-title: Fexto
+title: FEXTO
 lang: ko
 ---
 
 [English](./en/)
 
-# Fexto
+# FEXTO
 
 작고 단순한 모바일 앱을 만듭니다.
 
 ## 앱
 
-### Fexto - Currency Converter
+### FEXTO Currency Converter
 
 여러 통화를 한 화면에서 계산기처럼 변환하는 Android 앱입니다. 오프라인에서도 마지막 환율로 동작합니다.
 

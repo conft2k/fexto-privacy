@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Fexto - Currency Converter
+title: FEXTO Currency Converter
 lang: en
 ---
 
-[Fexto](/en/) · [한국어](../)
+[FEXTO](/en/) · [한국어](../)
 
-# Fexto - Currency Converter
+# FEXTO Currency Converter
 
 An Android app that converts many currencies at once with a calculator keypad.
 

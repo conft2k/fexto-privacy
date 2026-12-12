@@ -4,13 +4,13 @@ title: 개인정보처리방침
 lang: ko
 ---
 
-[Fexto](/) · [English](./en/) · [이용약관](../terms/)
+[FEXTO](/) · [English](./en/) · [이용약관](../terms/)
 
-# 개인정보처리방침 - Fexto - Currency Converter
+# 개인정보처리방침 - FEXTO Currency Converter
 
 시행일: 2026-12-12
 
-이 방침은 Fexto - Currency Converter 앱("앱")이 어떤 정보를 다루는지 설명합니다. 앱은 대한민국에 거주하는 개인 개발자가 만들었습니다. 연락처: conft2k@gmail.com
+이 방침은 FEXTO Currency Converter 앱("앱")이 어떤 정보를 다루는지 설명합니다. 앱은 대한민국에 거주하는 개인 개발자가 만들었습니다. 연락처: conft2k@gmail.com
 
 ## 1. 요약
 
