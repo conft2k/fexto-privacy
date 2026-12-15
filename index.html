@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEXTO</title>
+<meta name="description" content="FEXTO는 한 가지 일을 잘하는 작은 Android 앱을 만듭니다.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>:root{color-scheme:light dark;--navy:#0A2238;--navy2:#103A57;--mint:#00F59B;--sky:#0BB4E4;--deep:#0A8FC4;--bg:light-dark(#F6F9FB,#0A1B2B);--card:light-dark(#fff,#0E2133);--ink:light-dark(#0F1B24,#E1EAF1);--mute:light-dark(#3B4A56,#B4C4D0);--line:light-dark(#DCE5EC,#243B50)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,"Noto Sans KR",Inter,sans-serif;line-height:1.12;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.lang{font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:6px 14px;color:#fff}
+section{padding:72px 0}
+.lead{max-width:660px;margin-bottom:36px}.lead h2{font-size:clamp(28px,3.8vw,42px)}.lead p{color:var(--mute);font-size:17px;margin:12px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}footer svg{width:28px;height:28px}
+.hero>.wrap{width:100%}
+.hero{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;position:relative;overflow:hidden;min-height:min(86vh,720px);display:flex;flex-direction:column}
+.hero nav{display:flex;align-items:center;gap:10px;height:64px}
+.hero nav svg{width:30px;height:30px}.hero nav b{font:600 17px Sora,sans-serif;letter-spacing:.08em}
+.hero nav .sp{margin-left:auto;display:flex;gap:8px}
+.stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px;padding-block:24px 56px}
+.hero h1{font-size:clamp(52px,9vw,104px);font-weight:700;letter-spacing:.04em}
+.hero p{font-size:clamp(18px,2vw,21px);color:#D2F1FF;max-width:26em;margin:16px 0 0}
+.mark{width:min(100%,400px);height:auto;justify-self:center;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45))}
+.shard{position:absolute;pointer-events:none}
+.s1{left:-80px;bottom:-80px;width:340px;height:340px;background:var(--mint);opacity:.10;clip-path:polygon(0 0,100% 100%,0 100%)}
+.s2{right:-60px;top:-60px;width:420px;height:420px;background:var(--sky);opacity:.12;clip-path:polygon(0 0,100% 0,100% 100%)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rules article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.rules i{display:block;width:34px;height:34px;margin-bottom:18px;clip-path:polygon(0 0,100% 0,0 100%)}
+.rules h3{font-size:20px;margin-bottom:8px}.rules p{margin:0;color:var(--mute);font-size:15px}
+.sys{background:var(--navy);color:#fff}.sys .lead p{color:#B4C4D0}
+.sysgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.parts div{background:#0E2133;border:1px solid #243B50;border-radius:18px;padding:16px;text-align:center;font-size:14px;color:#B4C4D0}
+.parts svg{width:100%;max-width:120px;height:auto;display:block;margin:0 auto 10px}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.sw div{border-radius:16px;aspect-ratio:1/1.15;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;font-size:13px;line-height:1.3;border:1px solid rgba(255,255,255,.12)}
+.sw b{font-size:14px}
+.apps{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.app{border-radius:24px;padding:30px;display:flex;gap:22px;align-items:center;text-decoration:none}
+.app svg{width:96px;height:96px;flex:none}
+.app h3{font-size:26px}.app p{margin:6px 0 0;font-size:15px}
+.fx{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff}
+.fx p{color:#D2F1FF}.fx .go{display:inline-block;margin-top:14px;font-weight:600;color:var(--mint)}
+.next{background:var(--card);border:1px dashed var(--line);color:var(--mute)}
+.next .ph{width:96px;height:96px;flex:none;border-radius:22px;background:var(--navy);position:relative;overflow:hidden}
+.next .ph::after{content:"";position:absolute;inset:26px;background:var(--sky);opacity:.5;clip-path:polygon(0 0,100% 0,0 100%)}
+.next h3{color:var(--ink)}
+@media(max-width:860px){.stage,.sysgrid,.apps{grid-template-columns:minmax(0,1fr)}.rules{grid-template-columns:minmax(0,1fr)}.mark{width:min(70%,300px)}.sw{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body>
+<header class="hero"><span class="shard s1"></span><span class="shard s2"></span>
+ <div class="wrap"><nav><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><b>FEXTO</b><span class="sp"><a class="lang" href="/fx/">FEXTO FX</a><a class="lang" href="/en/">English</a></span></nav></div>
+ <div class="wrap stage"><div><h1>FEXTO</h1><p>한 가지 일을 잘하는 작은 Android 앱. 빨리 열리고 읽기 쉬우며, 인터넷이 없어도 쓸모 있습니다.</p></div><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg></div>
+</header>
+<main>
+<section><div class="wrap"><div class="lead"><h2>FEXTO 앱을 만드는 방식</h2><p>FEXTO의 모든 앱은 같은 세 가지 원칙을 따릅니다.</p></div><div class="rules"><article><i style="background:var(--mint)"></i><h3>한 화면, 한 가지 일</h3><p>주요 작업이 첫 화면에 들어갑니다. 가입도, 안내 화면도, 방해되는 것도 없습니다.</p></article><article><i style="background:var(--sky)"></i><h3>신호가 없어도 동작</h3><p>앱에 필요한 데이터를 휴대폰에 보관해, 비행기 안이나 해외에서도 쓸 수 있습니다.</p></article><article><i style="background:var(--deep)"></i><h3>정직한 숫자</h3><p>데이터의 출처와 갱신 시각을 보여 주고, 참고용일 때는 분명히 알립니다.</p></article></div></div></section>
+<section class="sys"><div class="wrap"><div class="lead"><h2>삼각형 조각으로 만든 아이콘 가족</h2><p>FEXTO 아이콘은 모두 같은 짙은 남색 바탕 위에 삼각형 조각으로 그립니다. 가운데 모양과 강조색은 앱마다 달라서, 홈 화면에서 한 가족으로 보이면서도 서로 쉽게 구분됩니다.</p></div>
+ <div class="sysgrid"><div class="parts">
+  <div><svg viewBox="0 0 72 72"><defs><linearGradient id="n1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect width="72" height="72" rx="16" fill="url(#n1)"/></svg>남색 바탕</div>
+  <div><svg viewBox="0 0 72 72"><rect width="72" height="72" rx="16" fill="#0A2238"/><path fill="#00F59B" d="M18 26 L40 26 L30 36 L18 36Z"/><path fill="#0BB4E4" d="M40 26 L54 26 L54 40Z"/><path fill="#FFFFFF" d="M18 42 L36 42 L26 52 L18 52Z"/></svg>삼각형 조각</div>
+  <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg>FEXTO FX</div></div>
+ <div class="sw"><div style="background:#0A2238;color:#fff"><b>남색</b>#0A2238</div><div style="background:#103A57;color:#fff"><b>바다색</b>#103A57</div><div style="background:#00F59B;color:#00391F"><b>민트</b>#00F59B</div><div style="background:#0BB4E4;color:#00344A"><b>하늘</b>#0BB4E4</div><div style="background:#0A8FC4;color:#fff"><b>짙은 하늘</b>#0A8FC4</div></div></div></div></section>
+<section><div class="wrap"><div class="lead"><h2>앱</h2></div><div class="apps">
+ <a class="app fx" href="/fx/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><div><h3>FEXTO FX</h3><p>계산기, 팁 계산, 환율 추이를 갖춘 환율 변환 앱. Google Play 출시 준비 중입니다.</p><span class="go">FEXTO FX 보기 →</span></div></a>
+ <div class="app next"><span class="ph"></span><div><h3>더 많은 앱을 준비 중</h3><p>새 앱도 같은 남색 바탕에 저마다의 조각 모양으로 가족에 합류합니다.</p></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><span>FEXTO</span><span>연락처: conft2k@gmail.com</span></div></footer>
+</body></html>
