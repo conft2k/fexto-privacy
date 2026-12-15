@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-[FEXTO](/en/) · [FEXTO FX](/fx/en/) · [한국어](../) · [Terms of Service](../../terms/en/)
+[Terms of Service](../../terms/en/)
 
 # Privacy Policy - FEXTO Currency Converter
 
