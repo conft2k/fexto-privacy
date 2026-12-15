@@ -10,15 +10,17 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto S
 a{color:inherit}
 h1,h2,h3{font-family:Sora,"Noto Sans KR",Inter,sans-serif;line-height:1.12;margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.lang{font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:6px 14px;color:#fff}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:64px}
+.top .home{display:flex;align-items:center;gap:10px;text-decoration:none}
+.top .home svg{width:30px;height:30px;flex:none}.top .home b{font:600 17px Sora,sans-serif;letter-spacing:.08em}
+.top .sp{margin-left:auto;display:flex;gap:8px}
+.top .btn2{display:inline-flex;align-items:center;justify-content:center;width:96px;height:36px;font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:18px;color:#fff;font-family:Inter,"Noto Sans KR",sans-serif}
+.top .btn2[aria-current]{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.7)}
 section{padding:72px 0}
 .lead{max-width:660px;margin-bottom:36px}.lead h2{font-size:clamp(28px,3.8vw,42px)}.lead p{color:var(--mute);font-size:17px;margin:12px 0 0}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}footer svg{width:28px;height:28px}
-nav.top{background:var(--navy);color:#fff}
-nav.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
-nav.top svg{width:34px;height:34px}nav.top b{font:600 18px Sora,sans-serif;letter-spacing:.02em}
-nav.top .sp{margin-left:auto;display:flex;gap:8px}
 .hero{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;position:relative;overflow:hidden}
 .hero::before,.hero::after{content:"";position:absolute;pointer-events:none}
 .hero::before{right:-120px;top:-60px;width:520px;height:520px;background:var(--mint);opacity:.10;clip-path:polygon(0 0,100% 0,0 100%)}
@@ -50,7 +52,7 @@ nav.top .sp{margin-left:auto;display:flex;gap:8px}
 .docs{display:flex;flex-wrap:wrap;gap:10px 22px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:44px}.feat,.list{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body>
-<nav class="top"><div class="wrap"><a href="/en/" aria-label="FEXTO"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg></a><b>FEXTO FX</b><span class="sp"><a class="lang" href="/en/">FEXTO</a><a class="lang" href="/fx/">한국어</a></span></div></nav>
+<nav class="top"><div class="wrap"><a class="home" href="/en/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><b>FEXTO</b></a><span class="sp"><a class="btn2" href="/fx/en/" aria-current="page">FEXTO FX</a><a class="btn2" href="/fx/" lang="ko">한국어</a></span></div></nav>
 <header class="hero"><div class="wrap">
  <div><h1>Every currency you need, <em>on one screen.</em></h1><p>Type an amount once and FEXTO FX converts it into all the currencies you follow, side by side. A calculator, a tip splitter and rate trends are built in.</p><div class="cta"><span class="btn">Coming soon to Google Play</span><span class="note">Android · free, ads removable with a one-time purchase · On Google Play as FEXTO Currency Converter</span></div></div>
  <div class="shots"><img src="/fx/img/convert-dark.webp" alt="FEXTO FX converter with calculator keypad, dark theme" width="520" height="788"><img src="/fx/img/trend-dark.webp" alt="FEXTO FX rate trend chart, dark theme" width="520" height="788"></div>

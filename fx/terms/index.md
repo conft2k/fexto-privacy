@@ -4,7 +4,7 @@ title: 이용약관
 lang: ko
 ---
 
-[FEXTO](/) · [FEXTO FX](/fx/) · [English](./en/) · [개인정보처리방침](../privacy/)
+[개인정보처리방침](../privacy/)
 
 # 이용약관 - FEXTO Currency Converter
 

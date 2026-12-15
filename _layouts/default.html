@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} | FEXTO FX</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>:root{color-scheme:light dark;--navy:#0A2238;--navy2:#103A57;--mint:#00F59B;--sky:#0BB4E4;--deep:#0A8FC4;--bg:light-dark(#F6F9FB,#0A1B2B);--card:light-dark(#fff,#0E2133);--ink:light-dark(#0F1B24,#E1EAF1);--mute:light-dark(#3B4A56,#B4C4D0);--line:light-dark(#DCE5EC,#243B50)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,"Noto Sans KR",Inter,sans-serif;line-height:1.12;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:64px}
+.top .home{display:flex;align-items:center;gap:10px;text-decoration:none}
+.top .home svg{width:30px;height:30px;flex:none}.top .home b{font:600 17px Sora,sans-serif;letter-spacing:.08em}
+.top .sp{margin-left:auto;display:flex;gap:8px}
+.top .btn2{display:inline-flex;align-items:center;justify-content:center;width:96px;height:36px;font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:18px;color:#fff;font-family:Inter,"Noto Sans KR",sans-serif}
+.top .btn2[aria-current]{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.7)}
+section{padding:72px 0}
+.lead{max-width:660px;margin-bottom:36px}.lead h2{font-size:clamp(28px,3.8vw,42px)}.lead p{color:var(--mute);font-size:17px;margin:12px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}footer svg{width:28px;height:28px}
+main.doc{max-width:780px;margin:0 auto;padding:40px 20px 64px}
+main.doc h1{font-size:clamp(26px,4vw,34px);margin:8px 0 18px}main.doc h2{font-size:21px;margin:34px 0 10px}main.doc h3{font-size:17px;margin:24px 0 8px}
+main.doc a{color:light-dark(#0A6F99,var(--sky))}main.doc code{font-size:.92em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+main.doc table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}main.doc th,main.doc td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+main.doc p:first-child{font-size:14px;color:var(--mute)}</style></head><body>
+{% if page.lang == 'en' %}{% assign alt = page.url | remove: 'en/' %}
+<nav class="top"><div class="wrap"><a class="home" href="/en/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><b>FEXTO</b></a><span class="sp"><a class="btn2" href="/fx/en/" aria-current="page">FEXTO FX</a><a class="btn2" href="{{ alt }}" lang="ko">한국어</a></span></div></nav>
+{% else %}{% assign alt = page.url | append: 'en/' %}
+<nav class="top"><div class="wrap"><a class="home" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><b>FEXTO</b></a><span class="sp"><a class="btn2" href="/fx/" aria-current="page">FEXTO FX</a><a class="btn2" href="{{ alt }}" lang="en">English</a></span></div></nav>
+{% endif %}
+<main class="doc">
+{{ content }}
+</main>
+<footer><div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><span>FEXTO FX</span><span>conft2k@gmail.com</span></div></footer>
+</body></html>

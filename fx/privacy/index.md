@@ -4,7 +4,7 @@ title: 개인정보처리방침
 lang: ko
 ---
 
-[FEXTO](/) · [FEXTO FX](/fx/) · [English](./en/) · [이용약관](../terms/)
+[이용약관](../terms/)
 
 # 개인정보처리방침 - FEXTO Currency Converter
 

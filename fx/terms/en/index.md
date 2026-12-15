@@ -4,7 +4,7 @@ title: Terms of Service
 lang: en
 ---
 
-[FEXTO](/en/) · [FEXTO FX](/fx/en/) · [한국어](../) · [Privacy Policy](../../privacy/en/)
+[Privacy Policy](../../privacy/en/)
 
 # Terms of Service - FEXTO Currency Converter
 
