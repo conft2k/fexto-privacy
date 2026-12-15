@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEXTO FX</title>
+<meta name="description" content="FEXTO FX (FEXTO Currency Converter): an Android app that converts many currencies at once with a calculator keypad.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>:root{color-scheme:light dark;--navy:#0A2238;--navy2:#103A57;--mint:#00F59B;--sky:#0BB4E4;--deep:#0A8FC4;--bg:light-dark(#F6F9FB,#0A1B2B);--card:light-dark(#fff,#0E2133);--ink:light-dark(#0F1B24,#E1EAF1);--mute:light-dark(#3B4A56,#B4C4D0);--line:light-dark(#DCE5EC,#243B50)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,"Noto Sans KR",Inter,sans-serif;line-height:1.12;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.lang{font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:6px 14px;color:#fff}
+section{padding:72px 0}
+.lead{max-width:660px;margin-bottom:36px}.lead h2{font-size:clamp(28px,3.8vw,42px)}.lead p{color:var(--mute);font-size:17px;margin:12px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}footer svg{width:28px;height:28px}
+nav.top{background:var(--navy);color:#fff}
+nav.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+nav.top svg{width:34px;height:34px}nav.top b{font:600 18px Sora,sans-serif;letter-spacing:.02em}
+nav.top .sp{margin-left:auto;display:flex;gap:8px}
+.hero{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;pointer-events:none}
+.hero::before{right:-120px;top:-60px;width:520px;height:520px;background:var(--mint);opacity:.10;clip-path:polygon(0 0,100% 0,0 100%)}
+.hero::after{right:120px;bottom:-140px;width:360px;height:360px;background:var(--sky);opacity:.14;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:64px 0;position:relative;z-index:1}
+.hero h1{font-size:clamp(34px,5vw,54px);font-weight:700}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero p{font-size:18px;max-width:34em;color:#D2F1FF;margin:18px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-bottom:40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;background:var(--mint);color:#00391F;font-weight:600}
+.note{font-size:14px;color:#B4C4D0}
+.shots{display:flex;gap:16px;justify-content:center;align-items:flex-end;padding-top:20px}
+.shots img{width:min(46%,250px);height:auto;border-radius:22px 22px 0 0;border:6px solid #06141F;border-bottom:0;display:block;box-shadow:0 -10px 40px rgba(0,0,0,.35)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.feat article{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.feat .txt{padding:22px 22px 18px}.feat h3{font-size:20px;margin-bottom:8px}.feat p{margin:0;color:var(--mute);font-size:15px}
+.feat .pic{margin-top:auto;background:linear-gradient(160deg,var(--navy2),var(--navy));padding:22px 22px 0;display:flex;justify-content:center}
+.feat .pic img{width:78%;max-width:240px;height:auto;border-radius:16px 16px 0 0;display:block}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:light-dark(#006C4A,var(--mint));margin-bottom:6px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 40px;margin:0;padding:0;list-style:none}
+.list li{padding:16px 0 16px 34px;border-top:1px solid var(--line);position:relative}
+.list li::before{content:"";position:absolute;left:0;top:21px;width:16px;height:16px;background:var(--sky);clip-path:polygon(0 0,100% 0,0 100%)}
+.list b{display:block}.list span{color:var(--mute);font-size:15px}
+.theme{background:var(--navy);color:#fff}.theme .lead p{color:#B4C4D0}
+.pair{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pair figure{margin:0}.pair img{width:100%;height:auto;border-radius:16px;display:block;border:1px solid #243B50}
+.pair figcaption{font-size:13px;color:#B4C4D0;margin-top:8px}
+.fine{font-size:14px;color:var(--mute)}
+.docs{display:flex;flex-wrap:wrap;gap:10px 22px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:44px}.feat,.list{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<nav class="top"><div class="wrap"><a href="/en/" aria-label="FEXTO"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg></a><b>FEXTO FX</b><span class="sp"><a class="lang" href="/en/">FEXTO</a><a class="lang" href="/fx/">한국어</a></span></div></nav>
+<header class="hero"><div class="wrap">
+ <div><h1>Every currency you need, <em>on one screen.</em></h1><p>Type an amount once and FEXTO FX converts it into all the currencies you follow, side by side. A calculator, a tip splitter and rate trends are built in.</p><div class="cta"><span class="btn">Coming soon to Google Play</span><span class="note">Android · free, ads removable with a one-time purchase · On Google Play as FEXTO Currency Converter</span></div></div>
+ <div class="shots"><img src="/fx/img/convert-dark.webp" alt="FEXTO FX converter with calculator keypad, dark theme" width="520" height="788"><img src="/fx/img/trend-dark.webp" alt="FEXTO FX rate trend chart, dark theme" width="520" height="788"></div>
+</div></header>
+<main>
+<section><div class="wrap"><div class="lead"><h2>Three tools under one keypad</h2><p>Swipe the panel at the bottom to switch between the keypad, the tip calculator and the trend chart. Your currency list stays in view.</p></div><div class="feat"><article><div class="txt"><span class="tag">Convert</span><h3>All rows at once</h3><p>Every row updates as you type. Tap a row to make it the input currency. Use + − × ÷ right on the keypad.</p></div><div class="pic"><img src="/fx/img/convert-light.webp" alt="Converter screen with five currencies and keypad" width="520" height="788" loading="lazy"></div></article><article><div class="txt"><span class="tag">Tip</span><h3>Tip and split the bill</h3><p>Pick a tip percentage, split between people and round up. The total shows in the local and your home currency.</p></div><div class="pic"><img src="/fx/img/tip-light.webp" alt="Tip calculator with 20% tip and total" width="520" height="788" loading="lazy"></div></article><article><div class="txt"><span class="tag">Trend</span><h3>See where the rate is going</h3><p>Chart your home and visiting currency over 1 week to 5 years, with high, low and average. Tap the pair to swap it.</p></div><div class="pic"><img src="/fx/img/trend-light.webp" alt="Rate trend chart for USD to KRW over 6 months" width="520" height="788" loading="lazy"></div></article></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="lead"><h2>Made for travel days</h2></div><ul class="list"><li><b>Works offline</b><span>The latest rates stay on your phone, so conversions keep working without a connection.</span></li><li><b>Clear about freshness</b><span>The update time is always shown, and older rates are marked.</span></li><li><b>Home and visiting currency</b><span>Mark where you live and where you are, and the trend chart follows that pair.</span></li><li><b>Fits foldables</b><span>Layouts for the cover screen and the unfolded screen, including four panes side by side.</span></li><li><b>Pull to refresh</b><span>Rates come from Frankfurter, an open exchange rate service.</span></li><li><b>Your order, your list</b><span>Add, remove and drag currencies into the order you want.</span></li></ul></div></section>
+<section class="theme"><div class="wrap"><div class="lead"><h2>Light, dark and FEXTO colors</h2><p>The default theme takes its navy, mint and sky blue from the app icon. Other accent colors and the system palette are one swipe away in Settings.</p></div><div class="pair"><figure><img src="/fx/img/convert-light.webp" alt="Light · Keypad" width="520" height="788" loading="lazy"><figcaption>Light · Keypad</figcaption></figure><figure><img src="/fx/img/convert-dark.webp" alt="Dark · Keypad" width="520" height="788" loading="lazy"><figcaption>Dark · Keypad</figcaption></figure><figure><img src="/fx/img/tip-dark.webp" alt="Dark · Tip" width="520" height="788" loading="lazy"><figcaption>Dark · Tip</figcaption></figure><figure><img src="/fx/img/trend-dark.webp" alt="Dark · Trend" width="520" height="788" loading="lazy"><figcaption>Dark · Trend</figcaption></figure></div></div></section>
+<section><div class="wrap"><p class="fine">Exchange rates are for reference only. Do not use them for trading or for any transaction where accuracy matters. Screens are from version 1.1.9 on a foldable cover screen.</p><p class="docs"><a href="/fx/privacy/en/">Privacy Policy</a><a href="/fx/terms/en/">Terms of Service</a></p></div></section>
+</main>
+<footer><div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#103A57"/><stop offset="1" stop-color="#0A2238"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/><path fill="#0BB4E4" d="M39.30,44.52 L48.48,35.28 L48.48,44.52 Z"/><path fill="#00F59B" d="M48.48,35.28 L68.70,35.28 L59.58,44.52 L48.48,44.52 Z"/><path fill="#0BB4E4" d="M59.58,44.52 L68.70,35.28 L68.70,44.52 Z"/><path fill="#00F59B" d="M39.30,44.52 L48.48,44.52 L48.48,50.22 L39.30,59.40 Z"/><path fill="#0A8FC4" d="M39.30,59.40 L48.48,50.22 L48.48,59.40 Z"/><path fill="#FFFFFF" d="M48.48,50.22 L63.30,50.22 L54.06,59.40 L48.48,59.40 Z"/><path fill="#0BB4E4" d="M54.06,59.40 L63.30,50.22 L63.30,59.40 Z"/><path fill="#FFFFFF" d="M39.30,59.40 L48.48,59.40 L48.48,63.60 L39.30,72.72 Z"/><path fill="#0BB4E4" d="M39.30,72.72 L48.48,63.60 L48.48,72.72 Z"/></svg><span>FEXTO FX is part of <a href="/en/">FEXTO</a>.</span><span>Contact: conft2k@gmail.com</span></div></footer>
+</body></html>

@@ -4,7 +4,7 @@ title: Terms of Service
 lang: en
 ---
 
-[FEXTO](/en/) · [한국어](../) · [Privacy Policy](../../privacy/en/)
+[FEXTO](/en/) · [FEXTO FX](/fx/en/) · [한국어](../) · [Privacy Policy](../../privacy/en/)
 
 # Terms of Service - FEXTO Currency Converter
 
@@ -35,7 +35,7 @@ These terms set out the conditions for using the FEXTO Currency Converter app ("
 ## 4. Ads
 
 - The app shows Google AdMob ads. Advertisers and Google decide the ad content; the developer does not endorse it.
-- Information handled for ads is described in the Privacy Policy (https://fexto.app/currency/privacy/en/).
+- Information handled for ads is described in the Privacy Policy (https://fexto.app/fx/privacy/en/).
 
 ## 5. Your obligations
 
