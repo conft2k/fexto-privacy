@@ -8,14 +8,14 @@ lang: en
 
 # Terms of Service - FEXTO Currency Converter
 
-Effective date: 2026-12-12
+Effective date: 2026-12-29
 
 These terms set out the conditions for using the FEXTO Currency Converter app ("the app"). The app is provided by an individual developer in the Republic of Korea ("the developer", publishing as Fexto Team). By installing or using the app, you agree to these terms.
 
 ## 1. The service
 
 - The app is a calculator that converts amounts between currencies.
-- The app is free and shows ads. Buying the paid "Remove ads" product stops ads from being shown.
+- The app is free and shows ads. Buying the paid "Remove ads" product stops ads from being shown, except in the cases described in section 3.
 - The app has no user accounts.
 
 ## 2. Exchange rates
@@ -27,7 +27,7 @@ These terms set out the conditions for using the FEXTO Currency Converter app ("
 ## 3. Paid product (Remove ads)
 
 - "Remove ads" is a one-time purchase made through Google Play. The price is the amount shown on the Google Play payment screen.
-- After purchase, ads are not shown on devices where you use the app with the same Google account. After reinstalling or changing devices, use "Restore purchases" in Settings to check your purchase again.
+- After purchase, ads are not shown on devices where you use the app with the same Google account. However, if the purchase has not yet been confirmed on that device, ads may be shown until it is (for example, if you bought it on another device, reinstalled the app, cleared its storage, or the app has not been able to check the purchase with Google Play for more than 30 days). Section 4 of the Privacy Policy describes how the app checks the purchase. In that case, you can use "Restore purchases" in Settings to check your purchase again.
 - Google Play processes payments and refunds. You can ask Google Play for a refund under the Google Play refund policy (https://support.google.com/googleplay/answer/2479637). These terms do not limit any consumer right to withdraw or cancel that applicable law gives you.
 - If a purchase is refunded or cancelled, ads may be shown again.
 - Remove ads only removes ads. It does not promise additional features or ongoing updates.
